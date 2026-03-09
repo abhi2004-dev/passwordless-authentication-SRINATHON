@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Profile</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <style>
+    .device-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .device-item {
+      padding: 0.6em;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+      font-size: 1rem;
+      color: #1e293b;
+    }
+    #registerDeviceBtn {
+      margin-top: 1rem;
+      padding: 0.75rem 2rem;
+      font-size: 1.1rem;
+      font-weight: 700;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #a8e6cf, #dcedc1, #ffd3b6);
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(172, 225, 203, 0.5);
+      transition: back-ground 0.3s ease;
+      display: none;
+    }
+    #registerDeviceBtn:hover {
+      background: linear-gradient(90deg, #fcd34d, #facc15);
+    }
+    #alreadyRegisteredMsg {
+      display: none;
+      margin-top: 1rem;
+      color: #38a169;
+      font-weight: 600;
+      font-size: 1.07em;
+    }
+  </style>
+</head>
+<body>
+  <h2>User Profile</h2>
+  <p>Username: <strong id="username">Loading...</strong></p>
+
+  <h3>Registered Devices:</h3>
+  <ul id="deviceList" class="device-list"></ul>
+
+  <div id="registerArea">
+    <button id="registerDeviceBtn">Register This Device</button>
+    <span id="alreadyRegisteredMsg">Device info not found or already registered.</span>
+  </div>
+  <div id="registerArea">
+  <button id="registerDeviceBtn">Register This Device</button>
+  <span id="alreadyRegisteredMsg" style="display:none; color:green; font-weight:600;"></span>
+</div>
+
+
+  <script src="/js/profile.js" defer></script>
+</body>
+</html>

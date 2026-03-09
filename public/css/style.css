@@ -1,0 +1,209 @@
+/* --- Google Font --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* --- General & Background --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    /* Pastel blue, green, and pink gradient */
+    background: linear-gradient(135deg, #e0f7fa, #d4f8e8, #ffe0f0);
+    color: #4a5568;
+}
+
+/* --- Main Card --- */
+.card {
+    background: #ffffff;
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.welcome-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 2.5rem;
+    color: #333;
+}
+
+/* --- Form Styles --- */
+.card form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+}
+
+.input-group label {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #555;
+    width: 120px;
+    text-align: left;
+}
+
+.input-group input {
+    flex-grow: 1;
+    padding: 0.75rem 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #a7d8de;
+    box-shadow: 0 0 0 4px rgba(167, 216, 222, 0.3);
+}
+
+/* --- Button Styles --- */
+.btn {
+    width: auto;
+    padding: 0.8rem 2.5rem;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    align-self: center;
+    background: linear-gradient(90deg, #a8e6cf, #dcedc1, #ffd3b6);
+    color: #587169;
+    box-shadow: 0 4px 15px rgba(172, 225, 203, 0.5);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(172, 225, 203, 0.7);
+}
+
+/* --- Login Links --- */
+.login-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.login-links a {
+    color: #6c757d;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.login-links a:hover {
+    color: #17a2b8;
+    text-decoration: underline;
+}
+
+/* ======================================================= */
+/* --- Modal/Profile Styles (Fixes Transparency) --- */
+/* ======================================================= */
+
+/* Backdrop for the modal */
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(10, 10, 10, 0.45);
+    z-index: 40;
+}
+
+.modal-backdrop.show { 
+    display: flex; 
+}
+
+/* CRITICAL FIX: Modal Inner Card - Forces a solid background */
+.modal-card {
+    background-color: #ffffff; 
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3); 
+    width: 90%;
+    max-width: 450px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+/* --- Device List and Badges --- */
+
+.device-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.device-item {
+    background: #f8faff;
+    padding: 1rem;
+    border-radius: 10px;
+    border-left: 4px solid #a8e6cf;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.device-item strong {
+    font-weight: 600;
+    color: #4a5568;
+}
+
+.badge {
+    padding: 0.3rem 0.6rem;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: white;
+}
+
+.badge.perm {
+    background-color: #38a169;
+}
+
+.badge.temp {
+    background-color: #f6ad55;
+}
+
+/* --- Utility and Message Styles --- */
+
+#message, #homeMsg {
+    text-align: center;
+    margin-top: 1.5rem;
+    padding: 0.75rem;
+    border-radius: 8px;
+    font-weight: 600;
+    display: none;
+}
+
+#message[style*="color: rgb(220, 53, 69)"], #homeMsg[style*="color: rgb(220, 53, 69)"] {
+    background-color: #fef2f2;
+    border: 1px solid #fc8181;
+    color: #dc3545 !important; 
+}
+
+#message[style*="color: rgb(30, 126, 52)"], #homeMsg[style*="color: rgb(30, 126, 52)"] {
+    background-color: #f0fff4;
+    border: 1px solid #90cdf4;
+    color: #1e7e34 !important;
+}

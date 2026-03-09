@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebAuthn New Device Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="card">
+        <h1 class="welcome-title">New Device</h1>
+        <p style="margin-top: -2rem; margin-bottom: 2rem; color: #6c757d;">
+            Enter your username to request login approval from one of your trusted devices.
+        </p>
+        
+        <form id="new-device-login-form">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required autocomplete="username webauthn">
+            </div>
+            
+            <button id="request-approval-btn" class="btn" type="submit">Request Approval</button>
+        </form>
+
+        <div id="waiting-area" style="display: none;">
+            <div class="spinner"></div> 
+            <p>Waiting for manual approval from the trusted device...</p>
+        </div>
+        
+        <p id="message" class="error"></p>
+
+        <div class="login-links">
+            <a href="login.html">Back to standard login</a>
+        </div>
+    </main>
+    
+    <script src="js/login-new-device.js"></script>
+</body>
+</html>

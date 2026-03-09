@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="card">
+        <h1 class="welcome-title">Login</h1>
+        
+        <form id="login-form" class="login-form">
+            <div class="input-group">
+                <label for="username-login">Username</label>
+                <input type="text" id="username-login" name="username" required autocomplete="username webauthn">
+            </div>
+            
+            <button id="login-btn" class="btn" type="submit">Login</button>
+        </form>
+
+        <!-- FIX: Added missing message element that login.js requires -->
+        <p id="message" style="display:none;"></p>
+
+        <div class="login-links">
+            <a href="index.html">Don't have an account? Register</a>
+            <a href="login-new-device.html">Login from a new device</a>
+        </div>
+    </main>
+    
+    <script src="js/login.js"></script>
+</body>
+</html>

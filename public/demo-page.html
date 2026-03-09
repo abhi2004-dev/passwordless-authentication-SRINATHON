@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DEMO: Grant Access</title>
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+    <div class="card" style="max-width: 500px;">
+        <h1 class="welcome-title">Internal Demo Tool</h1>
+        <p class="muted small">This screen simulates the pop-up on the user's trusted device. This action grants temporary access to the new device.</p>
+
+        <div style="margin-top: 2rem;">
+            <h2>Step 1: Grant Access to the New Device</h2>
+            <p class="muted small">Enter the username of the account that is waiting for approval.</p>
+            
+            <form id="grant-access-form" style="gap: 1rem;">
+                <div class="input-group">
+                    <label for="username-grant">Username</label>
+                    <input type="text" id="username-grant" placeholder="e.g., evaluator" required>
+                </div>
+                
+                <button type="submit" class="btn" style="background: linear-gradient(90deg, #38a169, #6ee7b7);">
+                    ✅ Grant Temporary Access
+                </button>
+            </form>
+            <p id="demoMsg" class="error" style="color: blue;"></p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('grant-access-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const username = document.getElementById('username-grant').value;
+            const msgEl = document.getElementById('demoMsg');
+            msgEl.textContent = 'Sending approval signal...';
+
+            try {
+                // This hits the backend /approval-status endpoint, which instantly sets the session.
+                const response = await fetch('/approval-status', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ username: username })
+                });
+
+                if (response.ok) {
+                    msgEl.style.color = '#1e7e34';
+                    msgEl.textContent = `SUCCESS! Temporary access granted for ${username}. Now check the New Device window.`;
+                    // Clear field to show the action is complete
+                    document.getElementById('username-grant').value = '';
+                } else {
+                    const data = await response.json();
+                    throw new Error(data.message || 'Server error during grant.');
+                }
+
+            } catch (error) {
+                msgEl.style.color = '#dc3545';
+                msgEl.textContent = `Error: ${error.message}`;
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="card">
+        <h1 class="welcome-title">Welcome</h1>
+
+        <!-- FIX: Changed id from "registration-message" to "message" to match register.js -->
+        <p id="message" style="display:none;"></p>
+
+        <form id="registration-form" class="registration-form">
+            <div class="input-group">
+                <label for="username-register">Username</label>
+                <input type="text" id="username-register" name="username" required autocomplete="username webauthn">
+            </div>
+            <div class="input-group">
+                <label for="devicename-register">Device Name</label>
+                <input type="text" id="devicename-register" name="deviceName" required>
+            </div>
+            
+            <button id="register-btn" class="btn" type="submit">Register</button>
+        </form>
+
+        <div class="login-links">
+            <p>Already have an account?</p>
+            <a href="login.html">Login Here</a>
+            <a href="login-new-device.html">Login from a new device</a>
+        </div>
+    </main>
+    
+    <script src="js/utils.js"></script>
+    <script src="js/register.js"></script>
+
+</body>
+</html>

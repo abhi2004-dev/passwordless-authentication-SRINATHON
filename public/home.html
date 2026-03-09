@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home — Secure App</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <style>
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(10,10,10,0.45);
+      z-index: 40;
+    }
+    .modal-backdrop.show { display: flex; }
+    /* (Include your existing CSS for modals/cards here) */
+  </style>
+</head>
+<body>
+  <div class="card" id="homeCard" role="main" aria-labelledby="welcomeTitle">
+    <h1 id="welcomeTitle" class="welcome-title">Welcome, <span id="username">—</span> 👋</h1>
+    <p class="muted small">Signed in on <strong id="currentDeviceName">this device</strong></p>
+    
+    <div style="display:flex; gap:1rem; justify-content:center; margin-top:1.25rem;">
+      <button id="profileBtn" class="btn">Profile</button>
+      <button id="logoutBtn" class="btn">Logout</button>
+    </div>
+    <p id="homeMsg" class="muted small" style="margin-top:1.25rem;"></p>
+    
+
+  </div>
+
+  <div id="profileModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:.5rem;">
+        <div>
+          <strong id="profileName">Username</strong>
+          <div id="profileSub" class="muted small">Manage registered devices</div>
+        </div>
+        <button id="closeProfile" class="btn" style="padding:.4rem .9rem;">Close</button>
+      </div>
+      <section style="margin-top:1rem;">
+        <h3 class="small" style="margin:0 0 .5rem 0;">Devices</h3>
+        <ul id="deviceList" class="device-list" aria-live="polite"></ul>
+      </section>
+      
+      <div id="registerArea" style="margin-top:1rem; display:none;">
+        <p class="muted small">This device has temporary access.</p>
+        <div style="display:flex; gap:.6rem; margin-top:.6rem;">
+          <button id="startRegisterBtn" class="btn">Register this device</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="codeModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      </div>
+  </div>
+
+  <script src="/js/home.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "name": "password-less-user-authentication-system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhi2004-dev/password-less-user-authentication-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/abhi2004-dev/password-less-user-authentication-system/issues"
+  },
+  "homepage": "https://github.com/abhi2004-dev/password-less-user-authentication-system#readme",
+  "dependencies": {
+    "@simplewebauthn/server": "^13.2.2",
+    "body-parse": "^0.1.0",
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

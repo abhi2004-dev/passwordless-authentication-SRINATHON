@@ -1,0 +1,158 @@
+{
+  "ashu": {
+    "username": "ashu",
+    "devices": [
+      {
+        "id": "xepyKeQjdao2iPb5yEo-VeoXRmMOMUlw6eXq1aiJ0LE",
+        "publicKey": "pQECAyYgASFYINpXKuMrtT3K_RzCYJQUH68YBEUCyi4uJxOqE4oOBlGUIlggrzI2kc2JNS9hDAFqhHtuofsEq6zn7FyFVDryUESev2Q",
+        "counter": 0,
+        "name": "abhi",
+        "registered": true,
+        "lastSeen": "2025-10-10T03:07:42.449Z"
+      }
+    ]
+  },
+  "abhi": {
+    "username": "abhi",
+    "devices": [
+      {
+        "id": "bNFbTX-DU1Xw1JMlTGpUz1GJ3T_pCdsTITQUxwtYuQw",
+        "publicKey": "pQECAyYgASFYIIy5jnEoEGhzlaeRu7LtBa6PnQsnkOwxFQDgHm9dglY1IlggavuOzBNNtCc-kMbSgsRguZQ4daAugkErV_YzjzS14zg",
+        "counter": 0,
+        "name": "ashu",
+        "registered": true,
+        "lastSeen": "2025-10-10T03:12:33.123Z"
+      }
+    ]
+  },
+  "afreed": {
+    "username": "afreed",
+    "devices": [
+      {
+        "id": "R3-CvxofmiM0ax6M7L1B2HMvfGUVnZ6ODfWcV64WQEk",
+        "publicKey": "pQECAyYgASFYIHS7cJiv8kSWLaMk96Wg12uOr4MbVAcABBUZBZUMpwm6IlggVLTEr0WmG_4_-3q8WeiGOaJg5us2omrkuaCqKBOpicI",
+        "counter": 0,
+        "name": "agreed",
+        "registered": true,
+        "lastSeen": "2025-10-10T03:21:48.731Z"
+      }
+    ]
+  },
+  "dog": {
+    "username": "dog",
+    "devices": [
+      {
+        "id": "8__MqldwyEb-erwJnw5oT68WPEwH9jaSujFZFvjZ2Y4",
+        "publicKey": "pQECAyYgASFYIFWdwZWhECeyEGyufq-qbBVr_RKIOZXfNzT2zaOnEISyIlggJUKT6XpJxKktj4KaYWAF82Csnk2vbnRD7vyI9DoLQyc",
+        "counter": 0,
+        "name": "cat",
+        "registered": true,
+        "lastSeen": "2025-10-10T04:05:11.200Z"
+      }
+    ]
+  },
+  "sweety": {
+    "username": "sweety",
+    "devices": [
+      {
+        "id": "SXuptXxkyleU48uRCTOTfKtN0y7BtD5nsMBZ6hGhgY8",
+        "publicKey": "pQECAyYgASFYIKyKxXGHyqBVbwcsX5MgpXlwvui-s4QoFE_TehTp_3P2IlggnG5BxFgdpJN4k-beGbXeDPylapWylamqxtoH9Gywgxs",
+        "counter": 0,
+        "name": "sweet",
+        "registered": true,
+        "lastSeen": "2025-10-10T04:16:30.779Z"
+      }
+    ]
+  },
+  "ashmitha": {
+    "username": "ashmitha",
+    "devices": [
+      {
+        "id": "zBMSpxystyWzyVPOfINLCypZQToy15N7_jMhWX1duB8",
+        "publicKey": "pQECAyYgASFYIFURS5ZpSH3HhDdxjr1CflzQjwmZnTwOvJHE0VzZfW9vIlggslyjSeYS3PcmxBcNE2Rqj7bPD6BvxXDKbeajomBMC9o",
+        "counter": 0,
+        "name": "samsung",
+        "registered": true,
+        "lastSeen": "2025-10-10T04:19:18.715Z"
+      }
+    ]
+  },
+  "xyz": {
+    "username": "xyz",
+    "devices": [
+      {
+        "id": "MLumxnkD7hCosIpJHNvDyTN3O_93Fj8XJ5oyIEd7EoM",
+        "publicKey": "pQECAyYgASFYIG1_hcqzlV_zz_x25NkJRPlpieXS8QAH_p2tgMNKxs_PIlggUUJrvsVuValirMvoeIiqV6MS2y94U8pDuGhIpC92Mek",
+        "counter": 1,
+        "name": "asggg",
+        "registered": true,
+        "lastSeen": "2025-10-10T04:26:18.937Z"
+      }
+    ]
+  },
+  "bus": {
+    "username": "bus",
+    "devices": [
+      {
+        "id": "TfpapYFcJf-diAzW-g7NkPJdJUWEbWJllfJTWvsJ264",
+        "publicKey": "pQECAyYgASFYIHPL7CEj3uOF2k8q_D7dHLOxsMlIHttXciA-ktFkfaw2IlggQFUXUm1NL3pmFYoquLEa38CQSvSTw6hIA_cVGqKFuA8",
+        "counter": 1,
+        "name": "bike",
+        "registered": true,
+        "lastSeen": "2025-10-10T04:38:13.832Z"
+      }
+    ]
+  },
+  "nayana": {
+    "username": "nayana",
+    "devices": [
+      {
+        "id": "-2VRR3jjByQXNAq9gtVrLLaH-kWx-0kIDswchRe6mVI",
+        "publicKey": "pQECAyYgASFYIPxZNCXYUDgo-xo-L2EK2c8wP5N2Oy01Pz7b1v_x27mZIlggmB-9iRqyWCoYpLGmJtrENnxav0gpo49B7oN4ZFiGpk8",
+        "counter": 0,
+        "name": "nayana",
+        "registered": true,
+        "lastSeen": "2025-10-10T04:54:25.713Z"
+      }
+    ]
+  },
+  "jain": {
+    "username": "jain",
+    "devices": [
+      {
+        "id": "zQ5q6y7CGQyjXTHxiDpXq-2A9boQRCviT065GYIugK4",
+        "publicKey": "pQECAyYgASFYICAKREGuKDT4Qo1hiD7CeguAZzlMvfzQld2EazBbSnvzIlggDh-eeN0lJOA7sUDitFKMsubPXTi87VkI83aFFOHL1yE",
+        "counter": 0,
+        "name": "jain",
+        "registered": true,
+        "lastSeen": "2025-10-10T04:56:33.657Z"
+      }
+    ]
+  },
+  "car": {
+    "username": "car",
+    "devices": [
+      {
+        "id": "ydUaLaPpUN_nddrBXK6OreEYaiePG8du1yTngPmu-zQ",
+        "publicKey": "pQECAyYgASFYINMzMUTFgVv73_RaidaLXunNFzGvb9YMbMnMwoQLHKIDIlggoz1uKXnHRwks6qlm6O3cWS4WtZy6SWn8FtLjiQBVB44",
+        "counter": 0,
+        "name": "car",
+        "registered": true,
+        "lastSeen": "2025-10-10T05:02:39.290Z"
+      }
+    ]
+  },
+  "bike": {
+    "username": "bike",
+    "devices": [
+      {
+        "id": "iZU2R9sw8f4MLqYurNs1FSfnXcuGKyQChKvVH4SNl4I",
+        "publicKey": "pQECAyYgASFYIC1ipD__KpFwvRb8SPH5ibK4M3eDhVlbxPugOSe4NU02Ilgge2vda9eQPOuMSy9oZhhUaI7YH4Utyn0jjRDTlMB-dcs",
+        "counter": 1,
+        "name": "bike",
+        "registered": true,
+        "lastSeen": "2025-10-10T05:05:16.386Z"
+      }
+    ]
+  }
+}
